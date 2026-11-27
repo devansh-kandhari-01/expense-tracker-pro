@@ -5,7 +5,7 @@ A full-stack **MERN Expense Tracker** that helps users manage their income, expe
 ## 🌐 Live Demo
 
 **Live Website:**  
-https://expense-tracker-pro-frontend-ea6p.vercel.app/login
+https://expense-tracker-pro-frontend-ea6p.vercel.app/
 
 **Backend API:**  
 https://backend-gamma-ten-13.vercel.app/
@@ -688,7 +688,7 @@ The application is deployed using **Vercel**.
 ## Frontend
 
 ```text
-https://expense-tracker-pro-frontend-ea6p.vercel.app/login
+https://expense-tracker-pro-frontend-ea6p.vercel.app/
 ```
 
 ## Backend
@@ -705,7 +705,7 @@ The deployed frontend communicates with the deployed backend using the `VITE_API
 
 | Resource | Link |
 |---|---|
-| 🌐 Live Website | https://expense-tracker-pro-frontend-ea6p.vercel.app/login |
+| 🌐 Live Website | https://expense-tracker-pro-frontend-ea6p.vercel.app/ |
 | ⚙️ Backend API | https://backend-gamma-ten-13.vercel.app/ |
 | 💻 GitHub Repository | https://github.com/devansh-kandhari-01/expense-tracker-pro |
 
